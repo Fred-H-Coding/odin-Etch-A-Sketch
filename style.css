@@ -1,0 +1,34 @@
+h1, h3, div{
+    text-align: center;
+}
+
+div.container {
+    border: 2px solid black;
+    padding: 5px;
+    height: 70vh;
+    aspect-ratio: 1/1;
+    justify-self: center;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.gridSizeInput{
+    margin: 15px;
+}
+
+.gridCreateButton {
+    margin-top: 15px;
+}
+
+/* Flex basis needs to be 100%/number of items in a row */
+/* Example: 4 x 4 is 16 boxes, so flex-basis becomes (100/4)% or (100/inputNum1)% */
+/* Use JS to update flex-basis based on number of div boxes created. */
+
+.gridBox {
+    border: 2px solid red;
+    margin: -2px;
+    align-self: stretch;
+    flex-basis: 25%
+}
