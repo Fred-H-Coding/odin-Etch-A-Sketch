@@ -10,3 +10,6 @@ function addBoxes () {
     sketchGrid.appendChild(boxElement);
     }
 }
+
+const gridCreateButton = document.querySelector(".gridCreateButton");
+gridCreateButton.addEventListener("click", () => )
